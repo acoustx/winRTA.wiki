@@ -8,7 +8,7 @@ There are many planned an possible developments:
 
 > Bring the internal FFT used for development into the user space.
 
-> Develop FAR (First Arrival Response).  This is a stimulus-response test that utilizes a test signal composed of fractional octave bursts added to together to cover the entire audio spectrum..  The test signal is sent through the loudspeakers and picked up by the receiving microphone.  The signal is then broken down into its individual bursts to isolate the early arrival response.
+> Develop FAR (First Arrival Response).  This is a stimulus-response test that utilizes a test signal composed of fractional octave bursts added to together to cover the entire audio spectrum.  The test signal is sent through the loudspeakers and picked up by the receiving microphone.  The signal is then broken down into its individual bursts to isolate the early arrival response.
 > The first iteration has shown to be useful, especially in difficult acoustic spaces.  The code for a second version has been written, but must be incorporated into the program.
 > This test has the potential to get data unavailable by gating techniques.
 
