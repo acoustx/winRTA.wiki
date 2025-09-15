@@ -6,6 +6,8 @@ There are many planned an possible developments:
 
 > Concurrent in addition to sequential multiplexing.
 
+> Implement Leq (m).
+
 > Bring the internal FFT used for development into the user space.
 
 > Develop FAR (First Arrival Response).  This is a stimulus-response test that utilizes a test signal composed of fractional octave bursts added to together to cover the entire audio spectrum.  The test signal is sent through the loudspeakers and picked up by the receiving microphone.  The signal is then broken down into its individual bursts to isolate the early arrival response.
